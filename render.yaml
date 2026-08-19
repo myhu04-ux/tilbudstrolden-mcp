@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tilbudstrolden-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start:http
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
