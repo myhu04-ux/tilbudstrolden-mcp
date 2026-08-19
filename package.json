@@ -38,7 +38,9 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/server.js",
+    "start:http": "node dist/server-http.js",
     "dev": "tsx watch src/server.ts",
+    "dev:http": "tsx watch src/server-http.ts",
     "lint": "biome check src/",
     "lint:fix": "biome check --write src/",
     "format": "biome format --write src/",
